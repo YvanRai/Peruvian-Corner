@@ -265,41 +265,7 @@
 .gallery-masonry img:hover { opacity: 0.88; }
 .gallery-masonry img:nth-child(3) { grid-column: span 2; aspect-ratio: 2/1; }
 
-/* PRESS */
-.chef-press {
-  background: var(--sand);
-  border-top: 0.5px solid var(--sand-mid);
-  padding: 5rem var(--pad);
-}
-.chef-press-inner {
-  max-width: var(--max-w);
-  margin: 0 auto;
-}
-.press-cards {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-  margin-top: 2rem;
-}
-.press-cards .press-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.press-card {
-  border: 1px solid transparent;
-  border-radius: var(--radius-md);
-  background: linear-gradient(var(--white), var(--white)) padding-box,
-              linear-gradient(135deg, var(--sand-mid), transparent) border-box;
-  padding: 2rem;
-}
-.press-card-quote {
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--ink);
-  line-height: 1.6;
-  margin-bottom: 1.25rem;
-  border-left: 2px solid var(--aji);
-  padding-left: 1rem;
-}
+/* PRESS (fuente de las notas de prensa sudamericana) */
 .press-card-source {
   font-size: 11px;
   font-weight: 500;
@@ -360,7 +326,6 @@
   .fanny-inner { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
   .gallery-masonry { grid-template-columns: repeat(2, 1fr); }
   .gallery-masonry img:nth-child(3) { grid-column: span 1; aspect-ratio: 1; }
-  .press-cards { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -668,31 +633,6 @@
     <img src="images/causa-de-tartar-de-salmon-potato-salad-n-salmon-tartare-2023-07-27-4.jpeg" alt="Salmon tartare causa" loading="lazy">
     <img src="images/tiradito-trufado-sashimi-ceviche-n-truffle-oil-2023-05-01-1.jpg" alt="Truffle tiradito" loading="lazy">
     <img src="images/chicharron-pork-belly-2023-07-02-3.jpeg" alt="Chicharrón" loading="lazy">
-  </div>
-</div>
-
-<!-- PRESS -->
-<div class="chef-press">
-  <div class="chef-press-inner">
-    <span class="section-eyebrow">What people say</span>
-    <h2 class="section-title">In the <em>press</em></h2>
-    <div class="press-cards">
-      <div class="press-card">
-        <div class="press-card-quote">Honolulu Magazine describes the spot as fairy-tale-like: a smiling sun mural and fresh flowers on white picnic tables under matching red umbrellas.</div>
-        <div class="press-card-source">Mari Taketa · <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer">Honolulu Magazine</a> · April 2025</div>
-      </div>
-      <div class="press-card">
-        <div class="press-card-quote">The magazine notes that the same hands that cook and serve each dish are the ones that painted the tables and set out the flowers — and that dining in comes with real plateware, down to the polished glass.</div>
-        <div class="press-card-source">Mari Taketa · <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer">Honolulu Magazine</a> · April 2025</div>
-      </div>
-      <div class="press-card">
-        <div class="press-card-quote">In his interview with the magazine, Miguel explains that he'll cook off-menu requests whenever he can — from a Peruvian fish stew to sushi, thanks to his background in a Japanese restaurant.</div>
-        <div class="press-card-source">Chef Miguel Torres · <em>agora</em> magazine (JAL Card) · June 2026</div>
-      </div>
-    </div>
-    <div style="margin-top:2rem;">
-      <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Read the full article</a>
-    </div>
   </div>
 </div>
 

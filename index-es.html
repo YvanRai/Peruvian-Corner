@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
-<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="index.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -422,6 +422,38 @@
   <div class="testimonials-footer">
     <a href="https://www.yelp.com/biz/peruvian-corner-hawaii-waialua-3" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ver todas las reseñas en Yelp</a>
   </div>
+  <div class="testimonials-press">
+    <span class="section-eyebrow">En la prensa</span>
+    <h3 class="section-title">Lo que dice la <em>prensa</em></h3>
+    <div class="press-cards">
+      <div class="press-card">
+        <div class="press-card-quote">Honolulu Magazine describe el lugar como un rincón con aire de cuento en Waialua: un mural con un sol sonriente y flores frescas sobre mesas blancas bajo sombrillas rojas a juego.</div>
+        <div class="press-card-source">Mari Taketa · <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer">Honolulu Magazine</a> · Abril 2025</div>
+      </div>
+      <div class="press-card">
+        <div class="press-card-quote">La revista destaca que las mismas manos que cocinan y sirven cada plato son las que pintaron las mesas y pusieron las flores — y que comer en el lugar viene con una presentación cuidada, hasta en la vajilla.</div>
+        <div class="press-card-source">Mari Taketa · <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer">Honolulu Magazine</a> · Abril 2025</div>
+      </div>
+      <div class="press-card">
+        <div class="press-card-quote">En su entrevista con la revista, Miguel explica que atiende pedidos fuera de la carta siempre que puede — desde un sudado de pescado hasta sushi, gracias a su paso por un restaurante japonés.</div>
+        <div class="press-card-source">Chef Miguel Torres · Revista <em>agora</em> (JAL Card) · Junio 2026</div>
+      </div>
+    </div>
+    <div style="margin-top:2rem;">
+      <a href="https://www.honolulumagazine.com/latin-foodscape-peruvian-corner/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Leer artículo completo</a>
+    </div>
+    <div class="press-video">
+      <h3 class="press-video-title">Peruvian Corner en The Champ Show Hawaii</h3>
+      <p class="press-video-desc">The Champ prueba la comida peruana por primera vez en la mesa de Fanny y el Chef Miguel: fresca, llena de sabor, y recibida con muchos "really good", "beautiful" y "awesome".</p>
+      <div class="press-video-frame" id="pressVideo" data-src="https://www.youtube-nocookie.com/embed/vMcfwUOfJ8I?start=773&end=1240&autoplay=1&rel=0" data-title="Peruvian Corner en The Champ Show Hawaii">
+        <button type="button" class="press-video-play" aria-label="Reproducir video: Peruvian Corner en The Champ Show Hawaii">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="currentColor"/></svg>
+          <span>Ver la entrevista</span>
+        </button>
+      </div>
+      <p class="press-video-source">Fuente: The Champ Show Hawaii (YouTube), episodio 533. Reproduce un fragmento corto; YouTube se carga solo cuando presionás play.</p>
+    </div>
+  </div>
 </section>
 <div class="section-seam" style="background:linear-gradient(to bottom, var(--sand), var(--white));"></div>
 
@@ -548,6 +580,21 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  var frame = document.getElementById('pressVideo');
+  if (!frame) return;
+  frame.querySelector('.press-video-play').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = frame.dataset.src;
+    f.title = frame.dataset.title;
+    f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.replaceChildren(f);
+  });
+})();
+</script>
 <script src="shared.js"></script>
 </body>
 </html>
